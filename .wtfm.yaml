@@ -1,0 +1,12 @@
+project:
+  name: executor
+  type: monorepo
+execution_policy:
+  trust: trusted-local
+  network: none
+  env_allowlist: []
+  secret_names: []
+doc:
+  attribution:
+    # Detector names in docs/security-audit.md and real provider integrations.
+    allow_terms: [openai]
