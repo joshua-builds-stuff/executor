@@ -1,0 +1,13 @@
+{
+  "docs": {
+    "docs/security-audit.md": {
+      "commit": "98d606bd",
+      "content_hash": "4a6ffaa31ef9c1b2",
+      "last_note": "Add the post-quantum cryptography (PQC) review",
+      "product_version": "1.4.0-beta.0",
+      "revision": 1,
+      "updated": "2026-12-03"
+    }
+  },
+  "schema": 1
+}
